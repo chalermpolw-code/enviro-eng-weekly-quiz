@@ -642,6 +642,10 @@ body.notice-open { overflow: hidden; }
   text-align: justify;
 }
 
+.notice-body p.notice-legal {
+  color: #1d2b27;
+}
+
 .notice-ok {
   display: block;
   width: 100%;
