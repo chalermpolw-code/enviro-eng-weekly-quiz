@@ -454,6 +454,229 @@ window.ENV_ENG_QUESTIONS = {
           instructorNote: "GAC contactors with on-site thermal regeneration involve high capital costs and are typically economical only for continuous, high-usage applications. For brief, seasonal taste-and-odor episodes, PAC can be dosed intermittently on a once-through basis with minimal capital expenditure. However, when PAC is applied ahead of rapid sand or mixed-media filters, operators must carefully limit dosage (and often use a small polyelectrolyte dose with mixed-media filtration) to prevent excessive head-loss buildup and avoid carbon-fines breakthrough into the distribution system."
         }
       ]
+    },
+    /* ================= Week 03 · 6 Dec 2026 · Biochemical Oxygen Demand (BOD) & Wastewater Oxygen Dynamics ================= */
+    {
+      id: "2026-12-06-easy",
+      weekLabel: "Week 03",
+      weekDate: "2026-12-06",
+      category: "easy",
+      title: "Biochemical Oxygen Demand (BOD): Fundamentals",
+      questions: [
+        {
+          id: "q1",
+          topic: "Water Quality • What BOD Measures",
+          prompt: "What does the Biochemical Oxygen Demand (BOD) test primarily measure in a water or wastewater sample?",
+          choices: [
+            "The total amount of dissolved oxygen initially present in the water",
+            "The amount of dissolved oxygen consumed by aerobic microorganisms as they decompose biodegradable organic matter",
+            "The amount of oxygen released by aquatic plants during photosynthesis",
+            "The concentration of inorganic salts and suspended minerals in the water"
+          ],
+          correctIndex: 1,
+          instructorNote: "Biochemical Oxygen Demand (BOD) measures the dissolved oxygen required by aerobic microorganisms to biologically oxidize biodegradable organic matter in a water sample. It does not measure initial DO (A), photosynthetic O₂ production (C), or inorganic mineral content (D)."
+        },
+        {
+          id: "q2",
+          topic: "Lab Method • Standard BOD₅ Conditions",
+          prompt: "Under standard laboratory procedures, what are the incubation temperature and duration for a routine BOD₅ test?",
+          choices: [
+            "4 °C for 5 days",
+            "20 °C for 5 days",
+            "25 °C for 10 days",
+            "37 °C for 24 hours"
+          ],
+          correctIndex: 1,
+          instructorNote: "The universal standard test (BOD₅) incubates samples at 20 °C for 5 days in the dark. This standardized temperature and duration allow consistent comparison of wastewater strength across laboratories and regulatory programs."
+        },
+        {
+          id: "q3",
+          topic: "Receiving Waters • Oxygen Depletion",
+          prompt: "Why is discharging wastewater with a very high BOD into a natural river or lake harmful to aquatic ecosystems?",
+          choices: [
+            "Rapid microbial decomposition of the organic waste depletes dissolved oxygen in the water, which can suffocate fish and other aerobic aquatic life",
+            "High BOD directly raises the water temperature to lethal levels",
+            "Organic waste immediately converts all dissolved oxygen into toxic chlorine gas",
+            "High BOD prevents sunlight from ever reaching the surface of the water"
+          ],
+          correctIndex: 0,
+          instructorNote: "High-BOD wastewater supplies abundant food for aerobic bacteria. As these microbes multiply and oxidize the organic matter, they rapidly consume dissolved oxygen from the receiving water, causing hypoxia or anoxia that can suffocate fish and other aquatic organisms."
+        },
+        {
+          id: "q4",
+          topic: "Stabilization Ponds • Algae–Bacteria Symbiosis",
+          prompt: "In a sunlit wastewater stabilization (oxidation) pond, how do algae and aerobic bacteria cooperate to treat organic wastewater?",
+          choices: [
+            "Bacteria produce oxygen through photosynthesis, which algae use to digest heavy metals",
+            "Algae produce dissolved oxygen through photosynthesis, which aerobic bacteria use to break down organic matter while releasing carbon dioxide that algae consume",
+            "Algae directly consume all solid waste while bacteria remain dormant during daylight hours",
+            "Both algae and bacteria convert dissolved oxygen into organic waste to stabilize the pond"
+          ],
+          correctIndex: 1,
+          instructorNote: "Oxidation (stabilization) ponds rely on an algal–bacterial symbiosis. During daylight, algae perform photosynthesis—consuming CO₂ and releasing O₂—while aerobic bacteria use that O₂ to oxidize organic waste and release CO₂ back into the pond."
+        },
+        {
+          id: "q5",
+          topic: "Lab Method • Dark Incubation",
+          prompt: "Why are standard BOD test bottles incubated in complete darkness?",
+          choices: [
+            "Aerobic bacteria can only survive and reproduce in total darkness",
+            "Exposure to light causes dissolved oxygen to escape through the glass walls of the bottle",
+            "Darkness prevents algae in the sample from photosynthesizing and producing extra oxygen, which would distort the measured oxygen consumption",
+            "Darkness is required to keep the water frozen at 0 °C"
+          ],
+          correctIndex: 2,
+          instructorNote: "If BOD bottles are exposed to light, any algae present will photosynthesize and generate dissolved oxygen, offsetting microbial oxygen consumption and yielding an artificially low BOD reading."
+        }
+      ]
+    },
+    {
+      id: "2026-12-06-intermediate",
+      weekLabel: "Week 03",
+      weekDate: "2026-12-06",
+      category: "intermediate",
+      title: "Biochemical Oxygen Demand (BOD): Dilution Calculations",
+      questions: [
+        {
+          id: "q1",
+          topic: "Calculation • Unseeded BOD₅",
+          prompt: "A technician conducts an unseeded BOD₅ test using a standard 300 mL BOD bottle. Exactly 15 mL of wastewater is added to the bottle, and the remaining volume is filled with aerated dilution water. The initial dissolved oxygen (D₁) of the diluted mixture is 8.2 mg/L, and after 5 days at 20 °C, the final dissolved oxygen (D₂) is 3.2 mg/L. What is the BOD₅ of the wastewater?",
+          choices: [
+            "5.0 mg/L",
+            "95 mg/L",
+            "100 mg/L",
+            "150 mg/L"
+          ],
+          correctIndex: 2,
+          instructorNote: "Dilution fraction: P = sample volume ÷ bottle volume = 15 mL ÷ 300 mL = 0.05\nUnseeded BOD₅ = (D₁ − D₂) ÷ P = (8.2 − 3.2) ÷ 0.05 = 5.0 ÷ 0.05 = 100 mg/L\n(Note: A common mistake is dividing by the dilution water volume (285 mL) instead of the total bottle volume (300 mL), which incorrectly yields 95 mg/L.)"
+        },
+        {
+          id: "q2",
+          topic: "Calculation • Initial DO of the Mixture",
+          prompt: "In an unseeded BOD₅ test using a 300 mL bottle, 30 mL of wastewater (with a sample DO of 2.0 mg/L) is mixed with 270 mL of aerated dilution water (with a DO of 8.0 mg/L). After 5 days of dark incubation at 20 °C, the final DO (D₂) in the bottle is 2.4 mg/L. What is the BOD₅ of the wastewater?",
+          choices: [
+            "46 mg/L",
+            "50 mg/L",
+            "56 mg/L",
+            "60 mg/L"
+          ],
+          correctIndex: 1,
+          instructorNote: "Dilution fraction: P = 30 ÷ 300 = 0.10, so the dilution water fraction is 1 − P = 0.90\nMass-weighted initial DO (D₁) of the mixture: D₁ = (0.10)(2.0 mg/L) + (0.90)(8.0 mg/L) = 0.20 + 7.20 = 7.40 mg/L\nUnseeded BOD₅ = (D₁ − D₂) ÷ P = (7.40 − 2.40) ÷ 0.10 = 5.00 ÷ 0.10 = 50 mg/L\n(Note: Assuming D₁ = 8.0 mg/L without accounting for the low-DO wastewater sample overestimates BOD₅ as 56 mg/L.)"
+        },
+        {
+          id: "q3",
+          topic: "Calculation • Sizing the Sample Volume",
+          prompt: "To obtain a reliable unseeded BOD₅ reading in a 300 mL bottle using dilution water at 8.0 mg/L DO, an analyst targets an optimal DO depletion of 4.0 mg/L (leaving 4.0 mg/L residual DO). If an industrial effluent has an estimated BOD₅ of 240 mg/L, what sample volume should be pipetted into the 300 mL bottle?",
+          choices: [
+            "2.5 mL",
+            "5.0 mL",
+            "10.0 mL",
+            "20.0 mL"
+          ],
+          correctIndex: 1,
+          instructorNote: "Target DO depletion in the 300 mL bottle: ΔDO = 4.0 mg/L\nRequired dilution fraction: P = ΔDO ÷ estimated BOD₅ = 4.0 ÷ 240 = 1/60\nRequired sample volume: V = P × 300 mL = 300 ÷ 60 = 5.0 mL\n(Equivalently, using the practical sizing rule V = (300 × 4.0) ÷ estimated BOD₅ = 1200 ÷ 240 = 5.0 mL.)\n(Note: Using 8.0 mg/L instead of 4.0 mg/L gives 10.0 mL, which would exhaust all dissolved oxygen in the bottle and invalidate the test.)"
+        },
+        {
+          id: "q4",
+          topic: "Calculation • Validity Criteria",
+          prompt: "An analyst sets up four unseeded dilutions of the same wastewater in standard 300 mL bottles, each starting with an initial DO of D₁ = 8.0 mg/L. After 5 days at 20 °C, the final DO values (D₂) are:\n• Bottle 1: 3 mL sample → D₂ = 6.3 mg/L\n• Bottle 2: 6 mL sample → D₂ = 4.8 mg/L\n• Bottle 3: 12 mL sample → D₂ = 2.4 mg/L\n• Bottle 4: 20 mL sample → D₂ = 0.4 mg/L\nApplying standard BOD validity criteria (minimum DO depletion of 2.0 mg/L and minimum residual DO of 1.0 mg/L), what is the reported average BOD₅ of the wastewater?",
+          choices: [
+            "138 mg/L",
+            "146 mg/L",
+            "150 mg/L",
+            "157 mg/L"
+          ],
+          correctIndex: 2,
+          instructorNote: "Check each bottle against both validity criteria (ΔDO = D₁ − D₂ ≥ 2.0 mg/L and D₂ ≥ 1.0 mg/L):\n• Bottle 1 (3 mL, P = 0.01): ΔDO = 8.0 − 6.3 = 1.7 mg/L < 2.0 mg/L → Invalid (insufficient depletion)\n• Bottle 2 (6 mL, P = 0.02): ΔDO = 8.0 − 4.8 = 3.2 mg/L ≥ 2.0 mg/L and D₂ = 4.8 mg/L ≥ 1.0 mg/L → Valid; BOD₅ = 3.2 ÷ 0.02 = 160 mg/L\n• Bottle 3 (12 mL, P = 0.04): ΔDO = 8.0 − 2.4 = 5.6 mg/L ≥ 2.0 mg/L and D₂ = 2.4 mg/L ≥ 1.0 mg/L → Valid; BOD₅ = 5.6 ÷ 0.04 = 140 mg/L\n• Bottle 4 (20 mL, P = 20/300): ΔDO = 7.6 mg/L, but D₂ = 0.4 mg/L < 1.0 mg/L → Invalid (residual DO too low)\nAverage of the valid bottles (Bottles 2 and 3) = (160 + 140) ÷ 2 = 150 mg/L"
+        },
+        {
+          id: "q5",
+          topic: "Stoichiometry • Theoretical Oxygen Demand",
+          prompt: "Complete aerobic biological oxidation of glucose (C₆H₁₂O₆, molar mass = 180 g/mol) proceeds according to the balanced reaction:\nC₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O\nGiven the molar mass of O₂ is 32 g/mol, what is the Theoretical Oxygen Demand (ThOD) of a solution containing 150 mg/L of glucose?",
+          choices: [
+            "80 mg/L",
+            "150 mg/L",
+            "160 mg/L",
+            "900 mg/L"
+          ],
+          correctIndex: 2,
+          instructorNote: "From the balanced equation, 1 mol of glucose (180 g) requires 6 mol of O₂ (6 × 32 = 192 g).\nOxygen-to-glucose mass ratio = 192 g O₂ ÷ 180 g glucose = 16/15 ≈ 1.067 mg O₂/mg glucose\nFor 150 mg/L of glucose: ThOD = 150 mg/L × 16/15 = 160 mg/L\n(Note: Using the atomic mass of oxygen (16 g/mol) instead of molecular O₂ (32 g/mol) is a common error that yields 80 mg/L.)"
+        }
+      ]
+    },
+    {
+      id: "2026-12-06-hard",
+      weekLabel: "Week 03",
+      weekDate: "2026-12-06",
+      category: "hard",
+      title: "Biochemical Oxygen Demand (BOD): Real-World Diagnostics",
+      questions: [
+        {
+          id: "q1",
+          topic: "Diagnostics • Chlorinated Effluent",
+          prompt: "A municipal wastewater treatment plant chlorinates its secondary effluent for disinfection prior to discharge. A technician collects a sample immediately downstream of the chlorine contact basin and runs a standard unseeded BOD₅ test without dechlorinating or reseeding the sample. The test reports an unusually low BOD₅ of 3 mg/L, despite the effluent still containing significant biodegradable organic matter. What is the most likely explanation, and what corrective action is needed?",
+          choices: [
+            "Chlorine instantaneously oxidizes all organic matter to CO₂, so 3 mg/L is an accurate measurement and no corrective action is needed",
+            "Residual chlorine kills or inhibits the aerobic microorganisms needed for biological oxidation, producing a false-low BOD; the sample must be dechlorinated and seeded with active microbes before incubation",
+            "Chlorine increases the solubility of oxygen in water so much that biological depletion cannot be detected by standard probes",
+            "Residual chlorine triggers rapid nitrification, which releases dissolved oxygen into the bottle and masks organic oxygen demand"
+          ],
+          correctIndex: 1,
+          instructorNote: "The BOD test depends entirely on viable aerobic microorganisms. Residual chlorine from disinfection kills or suppresses the microbial population, causing minimal oxygen uptake and a deceptively low (false-low) BOD₅. Standard practice requires neutralizing residual chlorine (dechlorination) and adding an active microbial seed before incubation."
+        },
+        {
+          id: "q2",
+          topic: "Diagnostics • Algae in Pond Effluent",
+          prompt: "Effluent discharged from a sunlit wastewater stabilization pond contains a high concentration of living green algae. When this unfiltered effluent is evaluated using the standard 5-day dark BOD test, the measured BOD often appears substantially higher than the net oxygen demand actually exerted in the sunlit pond. What is the primary reason for this discrepancy?",
+          choices: [
+            "In continuous darkness, algae cannot photosynthesize; instead, they consume oxygen via respiration, and algal cells that die during incubation become additional biodegradable organic matter oxidized by bacteria",
+            "Darkness prevents aerobic bacteria from consuming soluble organics, forcing algae to chemically convert dissolved oxygen into carbonate minerals",
+            "In the dark, algae release disinfectant compounds that react directly with dissolved oxygen",
+            "Standard dark bottles trap heat from algal metabolism, raising the temperature well above 20 °C and doubling chemical oxidation rates"
+          ],
+          correctIndex: 0,
+          instructorNote: "In a sunlit stabilization pond, algae generate more oxygen via photosynthesis during daylight than they consume via respiration. In a standard 5-day dark BOD bottle, photosynthesis stops completely; living algae respire (consuming O₂), and algal cells that die in the dark decompose as organic substrate for bacteria, substantially inflating the apparent BOD."
+        },
+        {
+          id: "q3",
+          topic: "Diagnostics • Toxicity in a Dilution Series",
+          prompt: "An environmental engineer performs a seeded BOD₅ dilution series on an untreated industrial chemical wastewater in 300 mL bottles. All four bottles satisfy the standard DO depletion and residual criteria, yet the calculated BOD₅ rises sharply as the sample is diluted further:\n• 20 mL sample → calculated BOD₅ = 45 mg/L\n• 10 mL sample → calculated BOD₅ = 110 mg/L\n• 5 mL sample → calculated BOD₅ = 210 mg/L\n• 2 mL sample → calculated BOD₅ = 215 mg/L\nWhat phenomenon best explains this pattern, and which value best represents the true biodegradable oxygen demand?",
+          choices: [
+            "Analytical error increases at small volumes, so the 20 mL bottle (45 mg/L) is the most reliable result",
+            "The wastewater contains toxic or inhibitory compounds that suppress microbial oxidation at lower dilutions; higher dilutions reduce the inhibitor below its toxicity threshold, so the plateau near 210–215 mg/L best represents the true BOD₅",
+            "Adding more dilution water supplies extra dissolved oxygen that accelerates chemical oxidation; therefore, the average of all four dilutions (145 mg/L) should be reported",
+            "The wastewater contains no biodegradable organics, and all oxygen depletion is solely due to dilution-water contamination"
+          ],
+          correctIndex: 1,
+          instructorNote: "A classic diagnostic signature of toxicity or inhibition in a BOD dilution series is a rising calculated BOD as sample volume decreases (higher dilution). At high sample concentrations, toxicants inhibit microbial metabolism; once diluted below the inhibition threshold, microbes oxidize the substrate normally and the calculated BOD levels off at a plateau (210–215 mg/L)."
+        },
+        {
+          id: "q4",
+          topic: "Diagnostics • Nitrogenous BOD (NBOD)",
+          prompt: "While reviewing long-term BOD curves for a partially nitrified biological treatment effluent, an engineer notices a distinct second upward surge in oxygen consumption starting around day 4–6. As a result, the plant's uninhibited BOD₅ exceeds its discharge permit limit even though carbonaceous organic removal is operating well. What causes this second-stage demand, and how is it isolated in routine monitoring?",
+          choices: [
+            "Sulfate-reducing bacteria begin oxidizing dissolved oxygen into hydrogen sulfide after day 4; acidifying the sample to pH 2 isolates the first stage",
+            "Nitrifying bacteria (already abundant in a partially nitrified effluent) oxidize ammonia and organic nitrogen to nitrite and nitrate (nitrogenous oxygen demand, NBOD); adding a nitrification inhibitor allows measurement of carbonaceous BOD (CBOD₅) alone",
+            "Suspended algae begin photosynthesizing after a 4-day lag; filtering the sample through a coarse mesh isolates the first stage",
+            "Atmospheric oxygen leaks past the bottle stopper after day 4; purging the bottle with nitrogen gas isolates the first stage"
+          ],
+          correctIndex: 1,
+          instructorNote: "Biological oxygen demand occurs in two stages: first-stage carbonaceous BOD (CBOD) and second-stage nitrogenous BOD (NBOD), where autotrophic nitrifying bacteria oxidize NH₃/NH₄⁺ to NO₂⁻ and NO₃⁻. In raw sewage, nitrifiers are scarce so NBOD typically starts after day 5–8; in partially nitrified secondary effluent, nitrifiers are already abundant and can exert significant NBOD within the 5-day window. Adding a chemical nitrification inhibitor suppresses nitrifiers so CBOD₅ can be measured separately."
+        },
+        {
+          id: "q5",
+          topic: "River Impact • BOD₅ vs. COD",
+          prompt: "An engineer is assessing the downstream dissolved oxygen impact of an industrial discharge containing slowly biodegradable and partially non-biodegradable synthetic organics entering a fast-flowing river. Why can neither the standard BOD₅ test alone nor the Chemical Oxygen Demand (COD) test alone fully characterize the river's oxygen response?",
+          choices: [
+            "BOD₅ always produces a larger numerical value than COD for synthetic industrial wastewaters, so COD is needed only to establish a lower bound",
+            "COD measures only oxygen added by river turbulence, whereas BOD₅ measures only inorganic nitrogen and phosphorus",
+            "BOD₅ is a static, 5-day bottle test that omits natural stream reaeration and may miss slow biodegradation or microbial acclimation lag, while COD oxidizes nearly all organic matter chemically without distinguishing biodegradable from non-biodegradable fractions",
+            "Neither test is applicable to freshwater rivers because both require saline conditions to calibrate microbial activity"
+          ],
+          correctIndex: 2,
+          instructorNote: "The standard BOD₅ test is a static, closed-bottle, 5-day measurement that does not incorporate natural stream reaeration and can underestimate oxygen demand from slowly biodegradable organics (which may take 20–30 days or require acclimated microbes). Conversely, COD uses a strong chemical oxidant to oxidize nearly all organic compounds—including recalcitrant, non-biodegradable fractions—so it overestimates the oxygen demand microbes will actually exert in the river. Using both tests together (along with stream reaeration modeling) provides a far more accurate environmental assessment."
+        }
+      ]
     }
   ]
 };
