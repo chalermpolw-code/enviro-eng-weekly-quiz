@@ -677,6 +677,229 @@ window.ENV_ENG_QUESTIONS = {
           instructorNote: "The standard BOD₅ test is a static, closed-bottle, 5-day measurement that does not incorporate natural stream reaeration and can underestimate oxygen demand from slowly biodegradable organics (which may take 20–30 days or require acclimated microbes). Conversely, COD uses a strong chemical oxidant to oxidize nearly all organic compounds—including recalcitrant, non-biodegradable fractions—so it overestimates the oxygen demand microbes will actually exert in the river. Using both tests together (along with stream reaeration modeling) provides a far more accurate environmental assessment."
         }
       ]
+    },
+    /* ================= Week 04 · 13 Dec 2026 · Industrial Gas Scrubbing and Flue Gas Cleaning ================= */
+    {
+      id: "2026-12-13-easy",
+      weekLabel: "Week 04",
+      weekDate: "2026-12-13",
+      category: "easy",
+      title: "Industrial Gas Scrubbing: Fundamentals",
+      questions: [
+        {
+          id: "q1",
+          topic: "Air Pollution • Acid Rain Precursors",
+          prompt: "Which pair of gaseous pollutants emitted from coal-fired power stations are primary precursors to acid rain and are commonly targeted by flue gas scrubbing systems?",
+          choices: [
+            "Methane (CH₄) and carbon monoxide (CO)",
+            "Sulfur dioxide (SO₂) and nitrogen oxides (NOₓ)",
+            "Nitrogen gas (N₂) and water vapor (H₂O)",
+            "Argon (Ar) and carbon dioxide (CO₂)"
+          ],
+          correctIndex: 1,
+          instructorNote: "Coal combustion releases sulfur dioxide (SO₂) from sulfur in the fuel and nitrogen oxides (NOₓ) from combustion air and fuel-bound nitrogen. In the atmosphere, both oxidize and react with water to form sulfuric and nitric acids, the primary drivers of acid rain."
+        },
+        {
+          id: "q2",
+          topic: "Wet Scrubbing • How It Works",
+          prompt: "In a wet gas scrubber, how are gaseous pollutants and fine mist droplets primarily removed from a contaminated exhaust stream?",
+          choices: [
+            "By burning the exhaust gas at extremely high temperatures to turn pollutants into ash",
+            "By passing the gas through a strong magnetic field that pulls pollutant molecules out of the air",
+            "By bringing the contaminated gas into close contact with a scrubbing liquid so the pollutants transfer into the liquid phase, which is then separated from the cleaned gas",
+            "By freezing the entire exhaust stream until all gases turn into solid crystals"
+          ],
+          correctIndex: 2,
+          instructorNote: "Wet scrubbers remove pollutants via gas-to-liquid mass transfer (absorption) and droplet/particle impaction. Once contaminants are captured in the scrubbing liquid, a separator (such as a mist eliminator or separator tank) removes the liquid from the cleaned exhaust gas."
+        },
+        {
+          id: "q3",
+          topic: "Wet Scrubbing • Atomization & Surface Area",
+          prompt: "Why is the scrubbing liquid sprayed into fine droplets (atomized) inside a wet scrubber rather than introduced as a single thick stream?",
+          choices: [
+            "Fine droplets create a much larger total surface area, greatly increasing gas–liquid contact and pollutant capture",
+            "Fine droplets are heavier than a continuous stream and sink immediately to the bottom of the tank",
+            "Atomizing the liquid eliminates the need to separate the liquid from the cleaned gas downstream",
+            "Spraying converts the liquid into a solid porous filter"
+          ],
+          correctIndex: 0,
+          instructorNote: "Mass transfer between gas and liquid occurs across the gas–liquid interface. Breaking a given volume of liquid into fine droplets dramatically increases total surface area per unit volume, speeding up pollutant absorption and cooling."
+        },
+        {
+          id: "q4",
+          topic: "Semi-Dry Scrubbing • Temperature & Moisture",
+          prompt: "In a semi-dry (spray-dryer) flue gas scrubbing process for sulfur dioxide (SO₂) removal, how do lowering the flue gas temperature (closer to saturation) and increasing its moisture content generally affect SO₂ removal efficiency?",
+          choices: [
+            "Both decrease SO₂ removal efficiency",
+            "Lower temperature decreases efficiency, whereas higher moisture increases efficiency",
+            "Neither temperature nor moisture has any noticeable effect on SO₂ removal",
+            "Both increase SO₂ removal efficiency"
+          ],
+          correctIndex: 3,
+          instructorNote: "In dry and semi-dry SO₂ scrubbing, lowering the flue gas temperature toward adiabatic saturation and increasing moisture content enhance surface hydration and ionic reaction rates on the sorbent, thereby increasing SO₂ removal efficiency."
+        },
+        {
+          id: "q5",
+          topic: "Wet Scrubbing • Chemical Reagents",
+          prompt: "When treating a toxic or acidic gas that has low solubility or reacts slowly with plain water, why do environmental engineers often add a chemical reagent (such as an alkali) to the scrubbing liquid?",
+          choices: [
+            "To raise the temperature of the exhaust gas leaving the stack",
+            "To chemically react with the pollutant and convert it into a dissolved, less hazardous compound, greatly improving removal efficiency",
+            "To make the exhaust plume more visible for routine inspection",
+            "To prevent the liquid from atomizing inside the spray nozzle"
+          ],
+          correctIndex: 1,
+          instructorNote: "Adding a reactive reagent (such as an alkaline solution) promotes chemical absorption: as pollutant molecules dissolve into the liquid, they rapidly react to form stable, non-volatile salts or benign compounds. This maintains a strong concentration driving force from the gas into the liquid and boosts removal efficiency."
+        }
+      ]
+    },
+    {
+      id: "2026-12-13-intermediate",
+      weekLabel: "Week 04",
+      weekDate: "2026-12-13",
+      category: "intermediate",
+      title: "Industrial Gas Scrubbing: Design Calculations",
+      questions: [
+        {
+          id: "q1",
+          topic: "Calculation • Baseline-Corrected Efficiency",
+          prompt: "During a performance test of a chemical fume scrubber, a continuous gas analyzer records an inlet toxic vapor concentration of 0.021 ppm and an outlet concentration of 0.004 ppm. However, the analyzer has a constant baseline (zero-offset) reading of 0.001 ppm caused by slow background discoloration of its sensing tape in clean air. What is the true (baseline-corrected) pollutant removal efficiency of the scrubber?",
+          choices: [
+            "81.0%",
+            "85.0%",
+            "88.5%",
+            "95.0%"
+          ],
+          correctIndex: 1,
+          instructorNote: "Subtract the constant 0.001 ppm baseline offset from both measurements before computing efficiency:\n• Corrected inlet: C_in = 0.021 − 0.001 = 0.020 ppm\n• Corrected outlet: C_out = 0.004 − 0.001 = 0.003 ppm\n• Removal efficiency: η = (C_in − C_out) ÷ C_in × 100% = (0.020 − 0.003) ÷ 0.020 × 100% = 0.017 ÷ 0.020 × 100% = 85.0%\n(Using the uncorrected values yields 81.0%, which underestimates true scrubber performance.)"
+        },
+        {
+          id: "q2",
+          topic: "Calculation • Liquid-to-Gas (L/G) Ratio",
+          prompt: "A jet Venturi wet scrubber treats a contaminated exhaust gas stream flowing at 2,000 m³/h using a scrubbing liquid flow rate of 200 L/min. What is the scrubber's liquid-to-gas (L/G) ratio expressed in m³ of liquid per 1,000 m³ of gas?",
+          choices: [
+            "0.1 m³ / 1,000 m³",
+            "12.0 m³ / 1,000 m³",
+            "6.0 m³ / 1,000 m³",
+            "60.0 m³ / 1,000 m³"
+          ],
+          correctIndex: 2,
+          instructorNote: "Convert the liquid flow rate to consistent units (m³/h):\nL = 200 L/min × 60 min/h = 12,000 L/h = 12 m³/h\nDivide by the gas flow rate expressed in units of 1,000 m³/h (2,000 m³/h = 2 × 1,000 m³/h):\nL/G = 12 m³/h ÷ 2 (thousand m³/h) = 6.0 m³ / 1,000 m³"
+        },
+        {
+          id: "q3",
+          topic: "Calculation • Scrubbers in Series",
+          prompt: "An industrial air pollution control system uses two scrubbers operating in series to capture a hazardous vapor. Stage 1 removes 80% of the entering pollutant, and Stage 2 removes 90% of the remaining pollutant leaving Stage 1. What is the overall removal efficiency of the two-stage system?",
+          choices: [
+            "85%",
+            "90%",
+            "99.8%",
+            "98%"
+          ],
+          correctIndex: 3,
+          instructorNote: "For control units in series, calculate the fraction of pollutant penetrating each stage:\n• Fraction exiting Stage 1: 1 − 0.80 = 0.20\n• Fraction exiting Stage 2: 0.20 × (1 − 0.90) = 0.20 × 0.10 = 0.02 (2%)\n• Overall removal efficiency: η_total = 1 − 0.02 = 0.98 = 98%\n(Efficiencies in series are neither averaged nor directly added; penetration fractions multiply.)"
+        },
+        {
+          id: "q4",
+          topic: "Calculation • Multi-Pollutant Outlet Concentrations",
+          prompt: "Dry-basis flue gas from a coal-fired boiler contains 3,000 ppm of SO₂, 720 ppm of NO, and 80 ppm of NO₂. Assuming negligible change in total dry gas flow rate, if a post-combustion flue gas cleaning system achieves 90% removal of SO₂ and 75% removal of total NOₓ (NO + NO₂), what are the outlet concentrations of SO₂ and total NOₓ?",
+          choices: [
+            "300 ppm SO₂ and 200 ppm NOₓ",
+            "300 ppm SO₂ and 180 ppm NOₓ",
+            "2,700 ppm SO₂ and 600 ppm NOₓ",
+            "300 ppm SO₂ and 260 ppm NOₓ"
+          ],
+          correctIndex: 0,
+          instructorNote: "First combine NO and NO₂ to obtain inlet total NOₓ:\n[NOₓ]in = 720 + 80 = 800 ppm\nThen calculate the remaining (outlet) concentrations:\n• Outlet SO₂: 3,000 × (1 − 0.90) = 300 ppm\n• Outlet NOₓ: 800 × (1 − 0.75) = 200 ppm\n(Common pitfalls are applying the 75% removal only to NO or reporting the removed concentrations of 2,700 ppm and 600 ppm instead of outlet concentrations.)"
+        },
+        {
+          id: "q5",
+          topic: "Calculation • Nozzle Pressure Drop",
+          prompt: "In a jet Venturi wet scrubber, liquid atomization and pollutant removal efficiency are governed by the pressure drop across the spray nozzle (ΔP_nozzle = P_supply − P_scrubber). If a scrubber operates at an internal gas pressure of 10 kPa gauge and the pump supplies scrubbing liquid to the nozzle at 210 kPa gauge, what is the effective nozzle pressure drop, and why do engineers often approximate it simply by the gauge supply pressure?",
+          choices: [
+            "220 kPa; because atmospheric pressure adds to the internal gauge pressure",
+            "200 kPa; because most wet scrubbers operate near atmospheric pressure (0 kPa gauge), making gauge supply pressure approximately equal to nozzle pressure drop",
+            "210 kPa; because internal gas pressure inside a scrubber never affects liquid flow through a spray nozzle",
+            "20 kPa; because nozzle pressure drop equals supply pressure divided by internal gas pressure"
+          ],
+          correctIndex: 1,
+          instructorNote: "The effective pressure drop driving atomization across the spray nozzle is:\nΔP_nozzle = P_supply − P_scrubber = 210 kPa − 10 kPa = 200 kPa\nBecause most industrial wet scrubbers operate at or very close to atmospheric pressure (P_scrubber ≈ 0 kPa gauge), the gauge supply pressure at the nozzle is usually a close practical approximation of ΔP_nozzle."
+        }
+      ]
+    },
+    {
+      id: "2026-12-13-hard",
+      weekLabel: "Week 04",
+      weekDate: "2026-12-13",
+      category: "hard",
+      title: "Industrial Gas Scrubbing: Real-World Applications",
+      questions: [
+        {
+          id: "q1",
+          topic: "Process Design • Emergency Standby Scrubber",
+          prompt: "A chemical facility emits a small, continuous stream of toxic vapors during normal operations, but must also protect workers and nearby communities from a rare, massive, hot vapor release if an exothermic batch reactor experiences a runaway reaction. Engineers design a two-stage jet Venturi scrubber system in series:\n• Stage 1 (large, standby): Normally inactive; automatically turns on during a runaway using a large single-use (\"batch\") water supply to quench and condense boiling solvent vapors and capture droplets.\n• Stage 2 (small, continuous): Runs continuously with a recirculating reactive chemical solution to treat normal vent vapors (which pass through the dormant Stage 1) and any uncaptured vapors exiting Stage 1 during an emergency.\nWhy is a large, non-recirculated batch water supply preferred for Stage 1 over a continuous feed-and-blowdown loop with an in-line cooling heat exchanger?",
+          choices: [
+            "Plain water cannot pass through an in-line heat exchanger without freezing inside the Venturi throat",
+            "Because Stage 1 operates only during rare emergencies, installing and maintaining a continuous blowdown, chemical-makeup, and heat-exchanger cooling loop adds unjustified capital cost and control complexity for equipment that rarely or never runs",
+            "A non-recirculated water supply eliminates the need for a liquid–gas separator tank downstream of Stage 1",
+            "A continuous recirculation loop in Stage 1 would block normal vent gases from reaching Stage 2 when Stage 1 is turned off"
+          ],
+          correctIndex: 1,
+          instructorNote: "In continuously operating scrubbers, liquid recirculation with a small blowdown stream and heat exchanger minimizes water consumption and waste volume. However, for a dedicated emergency standby scrubber that may never (or very rarely) be triggered, a simple batch water supply with adequate tank volume to hold condensed solvent is far more economical, reliable, and less prone to control failures than maintaining a complex continuous recirculation/cooling system."
+        },
+        {
+          id: "q2",
+          topic: "Dry Scrubbing Chemistry • NO₂-Enhanced SO₂ Capture",
+          prompt: "In dry/semi-dry flue gas scrubbing using a solid metal-oxide sorbent (such as zinc oxide, ZnO), the presence of NOₓ in coal-combustion flue gas significantly enhances SO₂ capture, allowing 90% SO₂ removal at a higher operating temperature (57–66 °C) than in NOₓ-free gas (52–57 °C). Controlled tests further reveal that NO₂ produces a much stronger enhancement than NO, even at a fraction of the concentration. What is the most plausible scientific explanation, and why is operating at the higher temperature practically advantageous?",
+          choices: [
+            "NO₂ acts as an oxidizing agent that promotes the oxidation of SO₂ to sulfate, accelerating absorption; operating further above the adiabatic saturation temperature reduces moisture condensation, corrosion, and sticky filter-cake blinding in downstream fabric filters",
+            "NO₂ chemically reduces SO₂ into elemental sulfur vapor that passes harmlessly out the stack; higher temperatures increase natural stack buoyancy",
+            "NO₂ acts as an inert diluent that slows the flue gas; higher temperatures prevent carbon dioxide from solidifying inside the spray dryer",
+            "NO competes for active sites because it is far more water-soluble than NO₂; higher temperatures eliminate the need for moisture in the scrubber"
+          ],
+          correctIndex: 0,
+          instructorNote: "NO₂ is a much stronger oxidant than NO and facilitates the oxidation of absorbed SO₂ to sulfate on the sorbent surface, improving capture efficiency. In practical spray-dryer/fabric-filter operations, achieving 90% SO₂ removal at a higher temperature (greater approach to adiabatic saturation) avoids wet deposits, duct corrosion, and blinding of fabric-filter bags."
+        },
+        {
+          id: "q3",
+          topic: "Sorbent Design • Dispersed Beds & Operating Windows",
+          prompt: "When evaluating a fixed-bed solid sorbent (such as ZnO) for dry flue gas cleaning, engineers often disperse the active sorbent on an inert porous support (such as silica) rather than packing a dense bed of pure sorbent powder. What is the primary engineering benefit of dispersing the sorbent, and what competing operational challenge arises when trying to remove both SO₂ and NOₓ simultaneously in a single dry bed?",
+          choices: [
+            "Dispersion increases bed pressure drop so that gas velocity approaches zero; however, both SO₂ and NOₓ require identical ultra-low temperatures, making heating unnecessary",
+            "Dispersion prevents the sorbent from reacting with SO₂ so only NOₓ is captured; however, silica selectively absorbs CO₂ and blocks NOₓ diffusion",
+            "Dispersion minimizes gas channeling and improves sorbent utilization; however, SO₂ removal is favored at lower temperatures near saturation whereas NOₓ removal generally requires higher temperatures and/or higher active sorbent loading, making single-stage simultaneous optimization difficult",
+            "Dispersion acts as a combustion catalyst that converts SO₂ and NOₓ directly into harmless N₂ and O₂; however, the reaction only proceeds in completely dry, moisture-free gas"
+          ],
+          correctIndex: 2,
+          instructorNote: "Dispersing fine active sorbent particles in an inert support like silica prevents clumping and gas channeling, exposing more active surface area and increasing reagent utilization. At the same time, simultaneous multi-pollutant control faces an inherent operating-window conflict: SO₂ capture favors cooler, more humid conditions, whereas dry NOₓ capture often performs better at higher temperatures and higher active sorbent concentration—which is why staged configurations (e.g., partial SO₂ removal in a spray dryer followed by NOₓ and polishing SO₂ removal in a fabric filter) are explored."
+        },
+        {
+          id: "q4",
+          topic: "Equipment Selection • Jet Venturi vs. Packed Tower",
+          prompt: "For industrial exhaust streams that may experience sudden flow surges or contain two-phase mixtures (toxic gas plus entrained liquid droplets), engineers frequently select a jet Venturi (ejector) wet scrubber instead of a conventional packed-tower scrubber paired with a separate upstream blower. Which combination of features best explains this advantage?",
+          choices: [
+            "Packed towers cannot absorb water-soluble gases, whereas jet Venturi scrubbers rely on dense internal packing to maximize droplet retention",
+            "A jet Venturi scrubber requires lower liquid-to-gas (L/G) ratios and zero liquid pumping power because the incoming gas flow drives the spray nozzle",
+            "A jet Venturi scrubber removes gases exclusively by electrostatic charging, avoiding contact between the corrosive liquid and scrubber walls",
+            "The pressurized atomized liquid jet acts as the driving fluid to induce gas flow (creating draft) with very low internal flow resistance, allowing the scrubber to handle flow surges and two-phase mixtures without flooding, plugging, or damaging a mechanical fan"
+          ],
+          correctIndex: 3,
+          instructorNote: "A jet Venturi scrubber has an open, unobstructed throat with no packing to plug or flood, and the high-velocity atomized liquid jet transfers momentum to the gas phase—simultaneously scrubbing gases/droplets and generating suction draft. This makes it inherently resilient to sudden pressure-relief surges and two-phase releases that would damage a mechanical blower or flood a packed column."
+        },
+        {
+          id: "q5",
+          topic: "Systems Thinking • Sorbent Regeneration Trade-offs",
+          prompt: "When designing a dry metal-oxide flue gas cleaning system for a large (500 MW) coal-fired power plant, engineers consider regenerating the spent sorbent by cycling it between absorption and thermal desorption (heating to release a concentrated off-gas) rather than disposing of spent sorbent in a landfill. From a systems-level environmental engineering perspective, what is the primary motivation for regeneration, and what critical trade-off must be resolved before full-scale adoption?",
+          choices: [
+            "Regeneration lowers fresh sorbent consumption and solid-waste landfill volume; however, engineers must account for the thermal energy penalty of heating, sorbent degradation over repeated cycles, and safe downstream recovery or conversion of the concentrated SO₂/NOₓ off-gas (e.g., into sulfuric acid or elemental sulfur) so pollutants are not simply re-emitted",
+            "Regeneration completely eliminates both energy consumption and capital costs; however, the thermally desorbed off-gas is diluted below ambient concentrations and can be vented directly without treatment",
+            "Regeneration converts the metal-oxide sorbent permanently into coal ash for cement manufacturing; however, the sorbent can never be reused for a second absorption cycle",
+            "Regeneration removes the need for particulate collection upstream or downstream of the scrubber; however, heating spent sorbent converts SO₂ into non-toxic CO₂"
+          ],
+          correctIndex: 0,
+          instructorNote: "Regenerable flue gas scrubbing reduces raw material costs and avoids transferring an air pollution problem into a massive solid-waste landfill burden. However, it shifts the engineering challenge to thermal regeneration energy demand, mechanical/chemical attrition of the sorbent over many absorption–desorption cycles, and proper downstream processing of the concentrated SO₂/NOₓ off-gas into marketable byproducts (such as sulfuric acid or elemental sulfur) so that environmental benefits are genuinely realized."
+        }
+      ]
     }
   ]
 };
