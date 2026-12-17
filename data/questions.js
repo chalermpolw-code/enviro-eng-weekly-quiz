@@ -900,6 +900,229 @@ window.ENV_ENG_QUESTIONS = {
           instructorNote: "Regenerable flue gas scrubbing reduces raw material costs and avoids transferring an air pollution problem into a massive solid-waste landfill burden. However, it shifts the engineering challenge to thermal regeneration energy demand, mechanical/chemical attrition of the sorbent over many absorption–desorption cycles, and proper downstream processing of the concentrated SO₂/NOₓ off-gas into marketable byproducts (such as sulfuric acid or elemental sulfur) so that environmental benefits are genuinely realized."
         }
       ]
+    },
+    /* ================= Week 05 · 20 Dec 2026 · Municipal and Industrial Wastewater Treatment ================= */
+    {
+      id: "2026-12-20-easy",
+      weekLabel: "Week 05",
+      weekDate: "2026-12-20",
+      category: "easy",
+      title: "Wastewater Treatment: Fundamentals",
+      questions: [
+        {
+          id: "q1",
+          topic: "Primary Treatment • Grit Chamber",
+          prompt: "In a municipal wastewater treatment plant, what is the primary purpose of controlling the horizontal water flow velocity in a grit chamber?",
+          choices: [
+            "To disinfect harmful bacteria using high water turbulence",
+            "To allow heavy inorganic particles such as sand and gravel to settle while keeping lighter organic solids suspended",
+            "To dissolve oxygen gas into the water for aquatic life downstream",
+            "To filter out dissolved salts and heavy metals from the wastewater"
+          ],
+          correctIndex: 1,
+          instructorNote: "A grit chamber is a modified settling basin designed with a controlled horizontal velocity so that dense, abrasive inorganic solids (sand, grit, gravel) settle out—protecting downstream pumps from wear and preventing inert buildup in sludge digesters—while lighter organic solids remain suspended to move forward to primary sedimentation and biological treatment."
+        },
+        {
+          id: "q2",
+          topic: "Secondary Treatment • Role of Aeration",
+          prompt: "In an aerobic biological wastewater treatment tank, what is the main role of supplying dissolved oxygen (air) to the water?",
+          choices: [
+            "To freeze and separate clean water from solid waste",
+            "To enable aerobic microorganisms to break down organic pollutants into carbon dioxide, water, and new cellular material",
+            "To raise the water pH so that dissolved ammonia escapes as a gas",
+            "To react chemically with sand so that it floats to the surface"
+          ],
+          correctIndex: 1,
+          instructorNote: "In aerobic biological treatment (such as activated sludge or trickling filters), oxygen serves as the final electron (hydrogen) acceptor. Aerobic bacteria use oxygen to oxidize dissolved and colloidal organic pollutants into stable end products (CO₂, H₂O, and mineral derivatives—respiration) while using the released energy to grow new settleable bacterial cells (synthesis)."
+        },
+        {
+          id: "q3",
+          topic: "Nutrients • Phosphorus & Eutrophication",
+          prompt: "Why is it important to remove excess phosphorus from wastewater before discharging it into a lake or river?",
+          choices: [
+            "Phosphorus causes freshwater to freeze at a higher temperature during winter",
+            "Even very small concentrations of phosphorus can trigger excessive algae growth (eutrophication), which depletes dissolved oxygen",
+            "Phosphorus reacts with dissolved oxygen to form solid sand deposits",
+            "Phosphorus prevents sunlight from warming the surface of the water"
+          ],
+          correctIndex: 1,
+          instructorNote: "Phosphorus is typically the limiting nutrient in freshwater ecosystems. Concentrations above approximately 0.05 mg/L can trigger rapid algal blooms (eutrophication). When the algae die and decompose, aerobic bacteria consume large amounts of dissolved oxygen, harming fish and aquatic ecosystems."
+        },
+        {
+          id: "q4",
+          topic: "Tertiary Treatment • Activated Carbon",
+          prompt: "What physical property makes activated carbon especially effective at removing dissolved organic pollutants, odors, and tastes from water?",
+          choices: [
+            "Its extremely large internal surface area created by an extensive network of microscopic pores",
+            "Its ability to release chlorine gas when submerged in water",
+            "Its high electrical conductivity that neutralizes bacteria on contact",
+            "Its ability to dissolve in water and neutralize acids"
+          ],
+          correctIndex: 0,
+          instructorNote: "Activated carbon removes dissolved organic molecules primarily through physical adsorption driven by intermolecular (Van der Waals) forces. Its manufacturing process creates an enormous internal pore network—typically 950 to 1,500 m²/g—providing vast surface area for organic contaminants to adhere to."
+        },
+        {
+          id: "q5",
+          topic: "Tertiary Treatment • Reverse Osmosis",
+          prompt: "How does a reverse osmosis (RO) system separate pure water from dissolved salts and contaminants?",
+          choices: [
+            "By boiling the wastewater and condensing the resulting steam",
+            "By applying hydraulic pressure to the concentrated wastewater side to force water through a semi-permeable membrane, leaving dissolved solids behind",
+            "By using aerobic bacteria to consume dissolved inorganic salts",
+            "By passing the water through a coarse metal screen that traps dissolved salt ions"
+          ],
+          correctIndex: 1,
+          instructorNote: "Naturally, osmosis drives water across a semi-permeable membrane from a dilute solution to a concentrated solution. Reverse osmosis applies hydraulic pressure greater than the natural osmotic pressure on the concentrated wastewater side, forcing pure water through the membrane while rejecting dissolved salts and impurities."
+        }
+      ]
+    },
+    {
+      id: "2026-12-20-intermediate",
+      weekLabel: "Week 05",
+      weekDate: "2026-12-20",
+      category: "intermediate",
+      title: "Wastewater Treatment: Design Calculations",
+      questions: [
+        {
+          id: "q1",
+          topic: "Calculation • BOD₅ Removal in Series",
+          prompt: "Raw municipal wastewater enters a treatment plant with a 5-day biochemical oxygen demand (BOD₅) of 200 mg/L. The primary settling tank removes 30% of the incoming BOD₅, and the subsequent activated sludge process removes 90% of the BOD₅ entering it. What is the final effluent BOD₅ concentration?",
+          choices: [
+            "6 mg/L",
+            "14 mg/L",
+            "20 mg/L",
+            "54 mg/L"
+          ],
+          correctIndex: 1,
+          instructorNote: "Treatment units in series remove pollutants sequentially, so efficiencies compound rather than add directly:\n• BOD after primary = 200 mg/L × (1 − 0.30) = 140 mg/L\n• Final effluent BOD = 140 mg/L × (1 − 0.90) = 14 mg/L\n(Common trap: skipping the primary step gives 20 mg/L, and misapplying combined percentages yields incorrect values.)"
+        },
+        {
+          id: "q2",
+          topic: "Calculation • Sludge Volume Index (SVI)",
+          prompt: "A 1.0 L sample of mixed liquor from an aeration tank has a mixed liquor suspended solids (MLSS) concentration of 2,500 mg/L. After settling in a graduated cylinder for 30 minutes, the settled sludge occupies a volume of 200 mL. What is the Sludge Volume Index (SVI), and what does it indicate?",
+          choices: [
+            "80 mL/g, indicating good settling characteristics",
+            "80 mL/g, indicating severe sludge bulking",
+            "125 mL/g, indicating severe sludge bulking",
+            "250 mL/g, indicating poor settling characteristics"
+          ],
+          correctIndex: 0,
+          instructorNote: "The Sludge Volume Index (SVI) is the volume in millilitres occupied by 1 g (dry weight) of sludge after 30 minutes of settling. First convert MLSS from mg/L to g/L:\n• MLSS = 2,500 mg/L = 2.5 g/L\n• SVI = 200 mL/L ÷ 2.5 g/L = 80 mL/g\nAn SVI between 50 and 150 mL/g (ideally 50–100 mL/g) indicates a dense, well-settling sludge; values exceeding 200 mL/g indicate poor settling or sludge bulking."
+        },
+        {
+          id: "q3",
+          topic: "Calculation • Food-to-Microorganism (F/M) Ratio",
+          prompt: "An activated sludge aeration tank operates with a hydraulic retention time (θ = V/Q) of 6 hours and receives primary effluent with a BOD₅ of 150 mg/L. The mixed liquor suspended solids (MLSS) concentration is 2,500 mg/L, of which 80% is volatile suspended solids (MLVSS). What is the food-to-microorganism (F/M) ratio in day⁻¹?",
+          choices: [
+            "0.013 day⁻¹",
+            "0.24 day⁻¹",
+            "0.30 day⁻¹",
+            "0.45 day⁻¹"
+          ],
+          correctIndex: 2,
+          instructorNote: "The F/M ratio (also known as the sludge loading ratio) is based on the active volatile biomass (MLVSS) and expressed per day:\n• θ = 6 hr ÷ 24 hr/day = 0.25 day\n• MLVSS = 0.80 × 2,500 mg/L = 2,000 mg/L\n• F/M = BOD₅ ÷ (θ × MLVSS) = 150 mg/L ÷ (0.25 day × 2,000 mg/L) = 150 ÷ 500 = 0.30 day⁻¹\n(Common trap: using total MLSS instead of MLVSS yields 0.24 day⁻¹; forgetting to convert hours to days yields 0.0125 hr⁻¹.)"
+        },
+        {
+          id: "q4",
+          topic: "Calculation • Trickling Filter Hydraulic Loading",
+          prompt: "A high-rate trickling filter with a top surface area of 500 m² receives a primary wastewater flow (Q) of 2,000 m³/day and operates with a recirculation ratio (R = Q_r / Q) of 1.5. What is the total hydraulic loading rate applied to the surface of the filter?",
+          choices: [
+            "4.0 m³/(m²·day)",
+            "6.0 m³/(m²·day)",
+            "10.0 m³/(m²·day)",
+            "12.0 m³/(m²·day)"
+          ],
+          correctIndex: 2,
+          instructorNote: "The total flow applied to the surface of a recirculating trickling filter is the sum of the influent wastewater flow and the recirculated flow:\n• Q_total = Q + Q_r = Q(1 + R) = 2,000 m³/day × (1 + 1.5) = 5,000 m³/day\n• Hydraulic loading rate = Q_total ÷ A = 5,000 m³/day ÷ 500 m² = 10.0 m³/(m²·day)\n(Common trap: omitting the recirculated flow gives 4.0 m³/(m²·day); using only Q_r gives 6.0 m³/(m²·day).)"
+        },
+        {
+          id: "q5",
+          topic: "Concept Check • GAC Granule Size",
+          prompt: "Two identical adsorption columns are packed with the exact same mass (100 kg) of the same type of granular activated carbon, except Column 1 uses smaller granules than Column 2. How does reducing the granule size primarily affect the performance of Column 1 compared to Column 2?",
+          choices: [
+            "It increases both the rate of adsorption and the total equilibrium adsorptive capacity proportionally",
+            "It increases the rate of adsorption, but does not significantly change the total equilibrium adsorptive capacity",
+            "It decreases the pressure drop across the column while doubling the total adsorptive capacity",
+            "It decreases the rate of adsorption because smaller granules have less external surface area per unit volume"
+          ],
+          correctIndex: 1,
+          instructorNote: "Reducing particle size increases the external surface area per unit bed volume and shortens the internal diffusion path into the pores, which significantly increases the RATE of adsorption (faster kinetics). However, because almost all of activated carbon's surface area resides in its internal micropores, the TOTAL EQUILIBRIUM ADSORPTIVE CAPACITY per unit mass of carbon remains essentially unchanged.\n(Note that smaller granules also increase pressure drop across the bed.)"
+        }
+      ]
+    },
+    {
+      id: "2026-12-20-hard",
+      weekLabel: "Week 05",
+      weekDate: "2026-12-20",
+      category: "hard",
+      title: "Wastewater Treatment: Real-World Applications",
+      questions: [
+        {
+          id: "q1",
+          topic: "Process Integration • Recarbonation Before GAC",
+          prompt: "A tertiary wastewater treatment plant uses lime addition (raising the pH to approximately 11) for phosphorus precipitation, followed by an ammonia stripping tower, and finally granular activated carbon (GAC) columns to remove trace refractory organics. Before the water enters the GAC columns, engineers inject carbon dioxide (recarbonation) to lower the pH back to 7–8. What would most likely happen if the recarbonation step failed and pH 11 water entered the GAC columns?",
+          choices: [
+            "Adsorption efficiency would drop sharply, and calcium carbonate scale would foul the media and piping",
+            "The activated carbon would rapidly dissolve into carbon dioxide gas",
+            "Stripped ammonia gas would precipitate back into solid phosphorus inside the column",
+            "Adsorption efficiency would double because organic pollutants become completely non-polar at high pH"
+          ],
+          correctIndex: 0,
+          instructorNote: "Recarbonation with CO₂ converts excess hydroxides into carbonates and bicarbonates, lowering pH to neutral levels. Without recarbonation, water above pH 9 sharply decreases activated carbon's adsorption efficiency (many organic compounds ionize at high pH, becoming more polar and less attracted to the carbon surface, and supplemental biological activity on the carbon is inhibited). Simultaneously, supersaturated calcium and hydroxide ions precipitate as calcium carbonate (CaCO₃) scale, clogging piping, filter media, and carbon pores."
+        },
+        {
+          id: "q2",
+          topic: "Process Selection • Cold-Climate Ammonia Removal",
+          prompt: "A municipality located in a cold northern climate (where winter air temperatures routinely fall below 0 °C) requires reliable, year-round ammonia removal from secondary effluent. Why might an engineer choose selective ion exchange (such as a natural zeolite like clinoptilolite) over a conventional air-stripping tower, despite higher operating costs?",
+          choices: [
+            "Air stripping cannot operate at elevated pH, whereas selective ion exchange requires a pH above 12",
+            "Air stripping loses efficiency and suffers from freezing issues below 0 °C, whereas selective ion exchange maintains consistent performance across both summer and winter",
+            "Air stripping converts ammonia into toxic heavy metals at low temperatures",
+            "Selective ion exchange removes all dissolved organic matter and viruses simultaneously without any pretreatment"
+          ],
+          correctIndex: 1,
+          instructorNote: "Ammonia air stripping relies on mass transfer of free ammonia gas (NH₃) from water droplets into air. At low ambient temperatures (especially below 0 °C), ammonia becomes more soluble in water (lower Henry's law constant), drastically reducing stripping efficiency, and tower icing becomes a serious operational hazard. Selective ion exchange using clinoptilolite zeolite removes ammonium ions (NH₄⁺) effectively in both summer and winter and avoids liquid waste disposal when coupled with closed-loop regenerant recovery."
+        },
+        {
+          id: "q3",
+          topic: "Troubleshooting • RO Membrane Fouling",
+          prompt: "A tertiary reverse osmosis (RO) system treating brackish secondary effluent with high bicarbonate alkalinity and dissolved ferrous iron experiences a rapid rise in feed pressure drop and declining permeate flux. Which pretreatment strategy directly mitigates both fouling mechanisms?",
+          choices: [
+            "Raising the feedwater pH above 10 with lime and vigorously aerating the feed tank",
+            "Acidifying the feedwater to below pH 6 and minimizing aeration prior to the membrane",
+            "Removing back-pressure on the concentrate line so dissolved solids pass through the membrane",
+            "Replacing the semi-permeable RO membrane with a primary grit chamber"
+          ],
+          correctIndex: 1,
+          instructorNote: "High bicarbonate alkalinity promotes calcium carbonate (CaCO₃) scaling on the RO membrane surface as salts concentrate on the feed side. Acidifying the feedwater to below pH 6 shifts carbonate equilibrium toward dissolved CO₂/bicarbonate, preventing CaCO₃ precipitation (and also reducing hydrolysis in cellulose acetate membranes). Meanwhile, minimizing aeration keeps dissolved ferrous iron (Fe²⁺) in its soluble reduced state rather than oxidizing it to insoluble ferric hydroxide (Fe(OH)₃) precipitates that foul the membrane."
+        },
+        {
+          id: "q4",
+          topic: "Troubleshooting • Sludge Bulking",
+          prompt: "Following an unexpected surge of high-carbohydrate industrial waste into a municipal activated sludge plant, operators observe that the SVI jumps from 85 mL/g to 240 mL/g, the sludge blanket in the secondary clarifier rises toward the effluent weirs, and both effluent BOD₅ and suspended solids spike. What is occurring, and why does effluent BOD₅ increase even though microorganisms remain abundant?",
+          choices: [
+            "All microorganisms have died from toxic shock, leaving raw soluble organics untreated while the clarifier remains clear",
+            "Sludge bulking has reduced floc settling density so biomass overflows the clarifier weirs, and the escaping biological solids directly exert BOD₅ in the effluent",
+            "The grit chamber has reversed flow, pushing inorganic sand over the weirs, which directly increases BOD₅",
+            "High carbohydrate loading has converted the aeration tank into an anaerobic digester that raises effluent BOD₅ by producing methane"
+          ],
+          correctIndex: 1,
+          instructorNote: "An SVI above 200 mL/g signals SLUDGE BULKING, commonly triggered by sudden high-carbohydrate organic shock loads, nutrient imbalances, or improper aeration. Bulking produces low-density, poorly settling floc whose volume exceeds the capacity of the return sludge pumps. As the sludge blanket rises and spills over the secondary clarifier weirs, living and dead microbial cells enter the effluent. Because biomass is organic matter, these escaping solids directly exert oxygen demand, causing effluent BOD₅ and TSS to spike."
+        },
+        {
+          id: "q5",
+          topic: "Systems Thinking • Refractory Industrial Wastewater",
+          prompt: "A chemical manufacturing facility generates wastewater with low biodegradable organics (BOD₅ = 25 mg/L), high refractory (non-biodegradable) organics such as chlorinated aromatics and pesticides (COD = 350 mg/L), trace heavy metals, and strict discharge limits prohibiting residual chlorinated byproducts in the receiving water. Which treatment strategy is most technically and economically appropriate?",
+          choices: [
+            "A conventional low-rate trickling filter followed by heavy chlorination",
+            "An open stabilization pond relying solely on natural algal photosynthesis",
+            "Physical-chemical treatment (such as chemical precipitation and activated carbon adsorption) followed by ozonation as a polishing step",
+            "Direct ozonation of the raw untreated wastewater as the sole treatment process, since ozone selectively oxidizes only toxic compounds"
+          ],
+          correctIndex: 2,
+          instructorNote: "A very low BOD₅/COD ratio (25/350 ≈ 0.07) indicates that most organics are refractory (non-biodegradable), and trace heavy metals can cause toxic shock to biological populations—making standalone biological systems (the trickling filter and stabilization pond options) unsuitable. Physical-chemical treatment removes heavy metals (e.g., chemical precipitation) and bulk refractory organics (e.g., activated carbon adsorption). Ozonation is then ideal as a POLISHING step because ozone is a powerful oxidant (E° = 2.07 V) that leaves no chlorinated byproducts; however, because ozone oxidizes indiscriminately, using it alone on untreated raw wastewater is economically inefficient."
+        }
+      ]
     }
   ]
 };
